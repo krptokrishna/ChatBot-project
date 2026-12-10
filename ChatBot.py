@@ -10,6 +10,7 @@ from langchain_groq import ChatGroq
 from duckduckgo_search import DDGS
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_community.vectorstores import FAISS
+import os
 
 load_dotenv()
 
