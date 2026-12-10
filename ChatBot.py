@@ -89,9 +89,11 @@ class ChatState(TypedDict):
 # -----------------------------
 # LLM
 # -----------------------------
+
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
-    temperature=0
+    model="openai/gpt-oss-120b",
+    temperature=0,
+    api_key=os.getenv("GROQ_API_KEY")
 )
 
 llm_with_tools = llm.bind_tools(tools)
